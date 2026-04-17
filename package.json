@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "decomment": "^0.9.5",
+    "strip-comments": "^2.0.1"
+  }
+}
